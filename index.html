@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Travis Trace</title>
+<meta name="description" content="Travis Trace. Follow his results, schedule and stats.">
+<meta name="theme-color" content="#0d2a23">
+<link rel="canonical" href="https://travistrace.com/">
+<meta property="og:title" content="Travis Trace">
+<meta property="og:description" content="Follow his results, schedule and stats.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://travistrace.com/">
+<style>
+  :root {
+    --ink: #f6f1e4;
+    --ink-soft: rgba(246, 241, 228, 0.9);
+    --night: #0d2a23;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --sans: "Avenir Next", Avenir, "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    min-height: 100svh;
+    color: var(--ink);
+    font-family: var(--sans);
+    background: var(--night);
+    overflow: hidden;
+  }
+  .scene {
+    position: fixed; inset: 0;
+    background:
+      linear-gradient(180deg, rgba(8, 22, 17, 0.66) 0%, rgba(8, 22, 17, 0.38) 38%, rgba(8, 22, 17, 0.12) 62%, rgba(8, 22, 17, 0.6) 100%),
+      url(img/fairway-wide.jpg) center / cover no-repeat;
+  }
+  @media (max-aspect-ratio: 3/4) {
+    .scene {
+      background:
+        linear-gradient(180deg, rgba(8, 22, 17, 0.7) 0%, rgba(8, 22, 17, 0.42) 40%, rgba(8, 22, 17, 0.1) 64%, rgba(8, 22, 17, 0.6) 100%),
+        url(img/fairway-tall.jpg) center / cover no-repeat;
+    }
+  }
+  main {
+    position: relative;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: max(12svh, 72px) 24px 32px;
+    text-align: center;
+  }
+  h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(56px, 13vw, 132px);
+    line-height: 0.98;
+    letter-spacing: -0.02em;
+    text-shadow: 0 2px 30px rgba(6, 18, 14, 0.55);
+  }
+  .rule { width: 56px; height: 1px; margin: 32px auto; background: var(--ink-soft); }
+  .lede {
+    margin: 0 0 36px;
+    max-width: 30ch;
+    font-size: clamp(17px, 2.2vw, 20px);
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+  .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 56px;
+    padding: 0 30px;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--night);
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 14px 40px rgba(6, 22, 18, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .button:hover, .button:focus-visible { transform: translateY(-2px); box-shadow: 0 20px 48px rgba(6, 22, 18, 0.45); }
+  .button:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+  .button svg { width: 18px; height: 18px; }
+  footer {
+    margin-top: auto;
+    padding-top: 40px;
+    font-size: 14px;
+    color: rgba(246, 241, 228, 0.7);
+  }
+</style>
+</head>
+<body>
+<div class="scene" aria-hidden="true"></div>
+
+<main>
+  <h1>Travis Trace</h1>
+  <div class="rule" aria-hidden="true"></div>
+  <p class="lede">Follow his results, schedule and stats.</p>
+  <a class="button" id="pga-profile-link" href="https://www.pgatour.com/americas/player/56490/travis-trace" target="_blank" rel="noopener">
+    View PGA TOUR profile
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+  </a>
+  <footer>&copy; <span id="year">2026</span> Travis Trace</footer>
+</main>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
